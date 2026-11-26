@@ -1,0 +1,152 @@
+media:
+  input: media
+  output: media
+  extensions: [jpg, jpeg, png, webp]
+content:
+  - name: school_content
+    label: School Website Content
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: version
+        label: Content format version
+        type: number
+        readonly: true
+      - name: published
+        label: Last published marker
+        type: number
+        readonly: true
+      - name: site
+        label: School details and photo gallery
+        type: object
+        fields:
+          - name: name
+            label: School name
+            type: string
+          - name: motto
+            label: Homepage heading
+            type: string
+          - name: slogan
+            label: School motto
+            type: string
+          - name: about
+            label: About the school
+            type: rich-text
+          - name: vision
+            label: School vision
+            type: text
+          - name: values
+            label: School values
+            type: text
+          - name: address
+            label: Postal and physical address
+            type: text
+          - name: email
+            label: School email
+            type: string
+          - name: wa
+            label: Main WhatsApp number
+            type: string
+          - name: wa2
+            label: Secondary WhatsApp number
+            type: string
+          - name: head
+            label: Headteacher
+            type: string
+          - name: deputy
+            label: Deputy Headteacher
+            type: string
+          - name: acad
+            label: ICT contact / technician
+            type: string
+          - name: gallery
+            label: School photographs
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Photo title
+                type: string
+                required: true
+              - name: category
+                label: Photo category
+                type: string
+              - name: description
+                label: Caption and context
+                type: text
+              - name: image
+                label: Photograph (upload or choose)
+                type: image
+              - name: alt
+                label: Accessibility description
+                type: string
+              - name: credit
+                label: Photographer / licence credit
+                type: string
+              - name: source
+                label: Original source page
+                type: string
+      - name: announcements
+        label: News and announcements
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Unique item ID (letters, numbers and hyphens)
+            type: string
+            required: true
+          - name: title
+            label: Headline
+            type: string
+            required: true
+          - name: body
+            label: Announcement
+            type: rich-text
+          - name: date
+            label: Date
+            type: string
+          - name: aud
+            label: Audience
+            type: select
+            options:
+              values: [All, Parents, Teachers]
+      - name: resources
+        label: School learning resources
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Unique item ID (letters, numbers and hyphens)
+            type: string
+            required: true
+          - name: title
+            label: Resource title
+            type: string
+          - name: subject
+            label: Subject
+            type: string
+          - name: level
+            label: Grade / Form
+            type: string
+          - name: date
+            label: Date
+            type: string
+          - name: by
+            label: Uploaded by
+            type: string
+          - name: url
+            label: Public file URL
+            type: string
+          - name: fname
+            label: Download filename
+            type: string
+          - name: lib
+            label: Show in school library
+            type: boolean
+settings:
+  content: true
+  commit:
+    templates:
+      create: "Add {path} from Pages CMS"
+      update: "Update {path} from Pages CMS"

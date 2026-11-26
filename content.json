@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "published": 1795702639294,
+  "site": {
+    "name": "Chinua Primary School",
+    "motto": "Welcome to Chinua Primary School",
+    "slogan": "EDUCATION IS THE KEY TO SUCCESS",
+    "about": "Chinua School serves families across Mpongwe on the Copperbelt, offering Early Childhood Education (ECE), Primary (Grades 1–7) and Secondary (Forms 1–4) education aligned with the Zambian curriculum and Examinations Council of Zambia (ECZ) requirements.",
+    "vision": "Learners who are confident, capable and proud to serve Zambia.",
+    "values": "Discipline, respect, hard work and community: “One Zambia, One Nation”.",
+    "address": "P.O. Box 12, Mpongwe\nMpongwe District, Copperbelt Province, Zambia",
+    "email": "chinuaprimaryschool@gmail.com",
+    "wa": "+260968632857",
+    "wa2": "+260963363793",
+    "acad": "Mr. Chishala",
+    "head": "Mr. Mulenga",
+    "deputy": "Madam Muzumala",
+    "gallery": [
+      {
+        "title": "Pupils at Kafumbwe Primary School",
+        "category": "Zambian pupils",
+        "description": "A group of Zambian primary school pupils outside Kafumbwe Primary School in Katete District. This is a photograph of another Zambian school, included as a reference image.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Students_at_Kafumbwe_Primary_School_in_Katete_District%2C_Zambia_%2831613497000%29.jpg/960px-Students_at_Kafumbwe_Primary_School_in_Katete_District%2C_Zambia_%2831613497000%29.jpg",
+        "alt": "A group of Zambian school pupils, girls and boys, standing together outside a school.",
+        "credit": "Kyla Johnson / President’s Malaria Initiative (public domain)",
+        "source": "https://commons.wikimedia.org/wiki/File:Students_at_Kafumbwe_Primary_School_in_Katete_District,_Zambia_(31613497000).jpg"
+      },
+      {
+        "title": "Zambian schoolgirls",
+        "category": "Girls’ education",
+        "description": "A photograph of schoolgirls in Zambia, illustrating girls’ participation in education. Not a photograph of Chinua Primary School.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Zambia_school_girls.jpg/960px-Zambia_school_girls.jpg",
+        "alt": "Zambian schoolgirls standing together outdoors.",
+        "credit": "Balaji Kasirajan / CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Zambia_school_girls.jpg"
+      },
+      {
+        "title": "A rural classroom in Zambia",
+        "category": "Classrooms",
+        "description": "A simple rural classroom photographed in Zambia. The photograph is an example of a remote village learning space and is not Chinua’s classroom.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/ZambianSchool3.JPG/960px-ZambianSchool3.JPG",
+        "alt": "Interior of a simple rural classroom in Zambia with a chalkboard and wooden benches.",
+        "credit": "Florence Devouard / CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ZambianSchool3.JPG"
+      },
+      {
+        "title": "Pupils learning with computers",
+        "category": "ICT education",
+        "description": "Zambian pupils using computers in a school computer room. The historical photograph shows an early rural digital-learning project.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Zambian_kids_learning_how_to_use_computers.jpg/960px-Zambian_kids_learning_how_to_use_computers.jpg",
+        "alt": "Zambian pupils learning to use desktop computers in a computer room.",
+        "credit": "Peace Corps / public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Zambian_kids_learning_how_to_use_computers.jpg"
+      },
+      {
+        "title": "Outdoor learning in rural Zambia",
+        "category": "Rural school environment",
+        "description": "A rural community learning activity in Zambia, showing pupils gathered outdoors in a village setting. This is an example photograph, not a Chinua school event.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/ZambiaBushSchool.jpg/960px-ZambiaBushSchool.jpg",
+        "alt": "Children gathered for an outdoor learning activity in a rural Zambian setting.",
+        "credit": "Amanita Phalloides / CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:ZambiaBushSchool.jpg"
+      },
+      {
+        "title": "Chinua Primary School PTA meeting",
+        "category": "Parents and community",
+        "description": "Upload a genuine photograph of a Chinua Primary School PTA meeting here. Obtain permission from the adults shown before publishing.",
+        "image": "",
+        "alt": "Placeholder for an approved photograph of parents and teachers at a Chinua Primary School PTA meeting.",
+        "credit": "Chinua Primary School – add photographer credit",
+        "source": ""
+      },
+      {
+        "title": "Chinua school office and administration",
+        "category": "School offices",
+        "description": "Upload a genuine photograph of the Chinua school office or administration block here.",
+        "image": "",
+        "alt": "Placeholder for a photograph of the Chinua Primary School office.",
+        "credit": "Chinua Primary School – add photographer credit",
+        "source": ""
+      },
+      {
+        "title": "Chinua classrooms and school grounds",
+        "category": "School facilities",
+        "description": "Upload current photographs of Chinua classrooms, the school compound and learning spaces here.",
+        "image": "",
+        "alt": "Placeholder for current Chinua Primary School classrooms and grounds.",
+        "credit": "Chinua Primary School – add photographer credit",
+        "source": ""
+      }
+    ]
+  },
+  "staff": null,
+  "resources": [],
+  "announcements": []
+}
