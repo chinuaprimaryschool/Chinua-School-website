@@ -1,0 +1,6 @@
+UPLOAD THESE 5 FILES TO GITHUB (the school website repository):
+index.html, script.js, online.js, styles.css, config.js
+
+GitHub > Add file > Upload files > choose the 5 files > Commit changes.
+Upload them LAST, after the school server (SERVER folder) is working,
+because config.js points the website to the school server.

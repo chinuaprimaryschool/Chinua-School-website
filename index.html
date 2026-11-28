@@ -87,6 +87,8 @@
         Admissions
        </a>
       </li>
+      <li><a href="#apply">Apply Online</a></li>
+      <li><a href="#pupil">Pupil Results</a></li>
       <li>
        <button class="dd">
         Teachers
@@ -331,6 +333,7 @@
      <article class="admission-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Zambia_school_girls.jpg/960px-Zambia_school_girls.jpg" alt="Zambian primary school girls" loading="lazy"><div><span class="tag">Primary</span><h3>Grade 1 Application</h3><p>For learners applying to start Grade 1.</p><a class="btn g" href="grade-1-admission-form.pdf" download>Download Grade 1 Form</a></div></article>
      <article class="admission-card"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/ZambianSchool3.JPG/960px-ZambianSchool3.JPG" alt="Rural classroom in Zambia" loading="lazy"><div><span class="tag r">Secondary</span><h3>Form 1 Application</h3><p>For learners applying to start Form 1.</p><a class="btn g" href="form-1-admission-form.pdf" download>Download Form 1 Form</a></div></article>
     </div>
+    <div class="card admission-help" style="border-left:4px solid var(--g)"><h3>Prefer to apply online?</h3><p>Fill in the application and attach the documents from your phone. No printing needed.</p><a class="btn g" href="#apply">Apply online</a></div>
     <div class="card admission-help"><h3>Need help with admission?</h3><p>Contact the school before submitting the form. Bring the completed form and any supporting documents requested by the school.</p><span id="admBtns"></span></div>
    </section>
    <section class="v" id="v-news">
@@ -391,6 +394,35 @@
      </div>
     </div>
    </section>
+   <section class="v" id="v-apply">
+    <h2 class="s">Apply Online</h2>
+    <p class="mu">Parents and guardians can apply for a place and attach the documents here. The school office will contact you. Sending an application does not confirm admission.</p>
+    <div class="note" id="apply-off" style="display:none">Online applications are not switched on yet. Please download a form on the Admissions page and take it to the school office.</div>
+    <form class="card" id="apply-form" onsubmit="event.preventDefault();submitApply()" autocomplete="on">
+     <h3>Learner</h3>
+     <label>Learner's full name *</label><input name="childName" required maxlength="120">
+     <div class="row"><div><label>Class applied for *</label><select name="grade" id="ap-class" required></select></div><div><label>Date of birth</label><input name="dob" type="date"></div><div><label>Gender</label><select name="gender"><option value="">Choose…</option><option>Female</option><option>Male</option></select></div></div>
+     <label>Previous school (if any)</label><input name="prevSchool" maxlength="120">
+     <h3>Parent or guardian</h3>
+     <div class="row"><div><label>Full name *</label><input name="parentName" required maxlength="120" autocomplete="name"></div><div><label>Relationship</label><input name="relationship" maxlength="60" placeholder="Mother, father, guardian…"></div></div>
+     <div class="row"><div><label>Phone number *</label><input name="phone" type="tel" inputmode="tel" required maxlength="30" autocomplete="tel"></div><div><label>Email (optional)</label><input name="email" type="email" maxlength="120" autocomplete="email"></div></div>
+     <label>Home address</label><textarea name="address" rows="2" maxlength="500"></textarea>
+     <label>Anything else we should know (optional)</label><textarea name="notes" rows="2" maxlength="500"></textarea>
+     <h3>Documents</h3>
+     <p class="mu">Attach clear photos or PDFs, up to 8 files and 5 MB each (PDF, JPG, PNG or WEBP). For example: birth certificate or under-five card, last school report, parent or guardian's NRC, a passport-size photo, and the completed admission form.</p>
+     <input type="file" name="documents" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,application/pdf,image/*">
+     <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+     <label style="display:flex;gap:8px;align-items:flex-start"><input type="checkbox" name="consent" value="yes" style="width:auto;margin-top:4px" required><span>I confirm the information is correct and I agree that the school may keep these details and documents to process this application.</span></label>
+     <button class="btn g" id="ap-btn" type="submit">Submit application</button>
+     <div class="msg" id="ap-msg" role="status" aria-live="polite"></div>
+    </form>
+    <div class="card" id="apply-done" style="display:none"><h3>Application received</h3><p>Thank you. Your reference number is <b id="ap-ref"></b>. Please keep it. The school office will contact you on the phone number you gave.</p><a class="btn g" href="#admissions">Back to Admissions</a></div>
+   </section>
+   <section class="v" id="v-pupil">
+    <h2 class="s">Pupil Results</h2>
+    <p class="mu">Pupils open an account with their pupil number. The school approves the account, and your teacher's results appear here after an administrator approves them.</p>
+    <div id="pupil-body"></div>
+   </section>
    <section class="v" id="v-teacher">
     <div id="p-teacher">
     </div>
@@ -411,6 +443,8 @@
   <script src="config.js"></script>
   <script src="content-data.js"></script>
   <script defer="" src="script.js">
+  </script>
+  <script defer="" src="online.js">
   </script>
  </body>
 </html>

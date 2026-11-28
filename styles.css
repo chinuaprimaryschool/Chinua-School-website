@@ -175,3 +175,6 @@ label.chk input{width:auto;margin:0}
 .msg{margin-top:10px;font-size:14px;min-height:1px}.msg:empty{display:none}.msg.bad{color:var(--r)}.msg.ok{color:var(--g)}
 .office{margin-top:18px;padding-top:14px;border-top:1px solid var(--bd)}.office h3{font-size:16px}
 .login .link{margin:6px 12px 6px 0}
+
+.ot{width:100%;border-collapse:collapse;margin:8px 0}.ot th,.ot td{padding:6px 8px;border-bottom:1px solid var(--bd);text-align:left;font-size:14px;vertical-align:top}.ot th{color:var(--mu);font-weight:600;width:38%}
+@media print{header,nav,footer,.btn,.tabs{display:none!important}}
