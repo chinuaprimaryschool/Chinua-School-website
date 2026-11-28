@@ -62,3 +62,9 @@ The hero uses a subtle Ken Burns-style pan/zoom effect on a real photograph of p
 - Upload only photographs the school has permission to publish. Obtain parent/guardian permission before publishing identifiable learner photographs.
 
 **Storage note:** uploads are first stored in the browser on the device used for the upload. The exported `content.json` is the publishing step that makes those updates available to all visitors. Uploading files in a browser does not directly write to the GitHub repository.
+
+
+## Staff sign-in (Teachers' and Admin)
+- Show password tick box on every password field (sign-in, reset, Change passwords).
+- With a school server set in `config.js`, each person signs in with their staff email or phone number, creates their own account with a code sent automatically to that email/phone, and can reset a forgotten password the same way. Without a server address the portals keep the device-only passwords, and the reset page offers the office WhatsApp/email request plus recovery code.
+- See `../server/README.md` to put the server online.
