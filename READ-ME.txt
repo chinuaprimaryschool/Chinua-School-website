@@ -1,6 +1,7 @@
-UPLOAD THESE 5 FILES TO GITHUB (the school website repository):
-index.html, script.js, online.js, styles.css, config.js
+UPLOAD THESE 6 FILES TO GITHUB (the school website repository):
+index.html, script.js, online.js, styles.css, config.js, content-data.js
 
-GitHub > Add file > Upload files > choose the 5 files > Commit changes.
-Upload them LAST, after the school server (SERVER folder) is working,
-because config.js points the website to the school server.
+GitHub > Add file > Upload files > choose the 6 files > Commit changes.
+Upload them LAST, after the school server (SERVER folder) is working and /api/health shows ok:true.
+config.js points the website to the school server: if your Worker address is different,
+edit the one line in config.js to your real Worker address (no slash at the end).
